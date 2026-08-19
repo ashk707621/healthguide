@@ -1,10 +1,205 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>healthguide</title>
-  </head>
-  <body>
-    <h1>Welcome to HealthGuide</h1>
-    <p>General health information for everyone.</p>
-  </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HealthGuide - General Health Information</title>
+
+    <meta name="description"
+          content="HealthGuide provides easy-to-understand general health information, symptom information and guidance on when to seek medical care.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">HealthGuide</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#symptoms">Symptoms</a>
+        <a href="#emergency">Emergency</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+
+<main>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Understand Your Health Better</h1>
+
+        <p>
+            Simple and reliable general health information
+            to help you understand common symptoms and
+            know when professional medical care may be needed.
+        </p>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search a symptom, e.g. fever..."
+            >
+
+            <button onclick="searchHealth()">
+                Search
+            </button>
+
+        </div>
+
+        <p id="searchResult"></p>
+
+    </div>
+
+</section>
+
+
+<section class="section" id="symptoms">
+
+    <h2>Explore Common Symptoms</h2>
+
+    <p class="section-intro">
+        Learn about common symptoms, possible general causes,
+        self-care information and warning signs.
+    </p>
+
+
+    <div class="cards">
+
+        <a href="#" class="card">
+            <div class="icon">🌡️</div>
+            <h3>Fever</h3>
+            <p>General information about fever and warning signs.</p>
+        </a>
+
+
+        <a href="#" class="card">
+            <div class="icon">🤕</div>
+            <h3>Headache</h3>
+            <p>Learn about common types and possible causes.</p>
+        </a>
+
+
+        <a href="#" class="card">
+            <div class="icon">🤧</div>
+            <h3>Cough & Cold</h3>
+            <p>General information about common respiratory symptoms.</p>
+        </a>
+
+
+        <a href="#" class="card">
+            <div class="icon">🤢</div>
+            <h3>Stomach Pain</h3>
+            <p>Information about common causes and warning signs.</p>
+        </a>
+
+
+        <a href="#" class="card">
+            <div class="icon">🦴</div>
+            <h3>Back Pain</h3>
+            <p>Understand common causes and when to seek help.</p>
+        </a>
+
+
+        <a href="#" class="card">
+            <div class="icon">❤️</div>
+            <h3>Chest Pain</h3>
+            <p>Learn about important warning signs requiring attention.</p>
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="emergency" id="emergency">
+
+    <h2>🚨 When Should You Seek Medical Help?</h2>
+
+    <p>
+        Some symptoms can indicate a serious medical problem.
+        Seek urgent professional medical care when symptoms are
+        severe, sudden, worsening or accompanied by serious warning signs.
+    </p>
+
+    <div class="warning-list">
+
+        <div>⚠️ Severe difficulty breathing</div>
+
+        <div>⚠️ Severe or sudden chest pain</div>
+
+        <div>⚠️ Loss of consciousness</div>
+
+        <div>⚠️ Sudden weakness or difficulty speaking</div>
+
+        <div>⚠️ Severe bleeding</div>
+
+        <div>⚠️ Severe allergic reaction</div>
+
+    </div>
+
+</section>
+
+
+<section class="about" id="about">
+
+    <h2>About HealthGuide</h2>
+
+    <p>
+        HealthGuide is intended to provide general educational
+        health information in simple language.
+    </p>
+
+    <p>
+        The information provided on this website is not a diagnosis
+        and should not replace consultation with a qualified
+        healthcare professional.
+    </p>
+
+</section>
+
+
+<section class="disclaimer">
+
+    <h2>Important Medical Disclaimer</h2>
+
+    <p>
+        HealthGuide does not provide medical diagnosis or
+        individualized medical treatment. Information on this
+        website is provided for general educational purposes only.
+    </p>
+
+    <p>
+        If you have a medical concern, consult an appropriately
+        qualified healthcare professional. In an emergency,
+        seek immediate medical assistance.
+    </p>
+
+</section>
+
+</main>
+
+
+<footer>
+
+    <p>© 2026 HealthGuide</p>
+
+    <p>
+        General health information only ·
+        Not a substitute for professional medical advice
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
 </html>
